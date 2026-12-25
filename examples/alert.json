@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "source": "wazuh-lab",
+  "event_id": "demo-001",
+  "timestamp": "2025-01-01T12:00:00Z",
+  "host": "LAB-WIN01",
+  "rule_id": "demo-rule",
+  "source_ip": "192.0.2.10",
+  "reputation": "unknown"
+}
