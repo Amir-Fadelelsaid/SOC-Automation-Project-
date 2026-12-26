@@ -1,5 +1,7 @@
 # SOC automation with Wazuh, Shuffle and TheHive
 
+**[GitHub Actions verification](https://github.com/Amir-Fadelelsaid/SOC-Automation-Project-/actions/runs/51882027664)** · Seven tests passed. The CLI output also matched the committed queue byte for byte on a fresh runner using synthetic data.
+
 The workflow takes a Windows alert from Wazuh, adds context in Shuffle and presents a case to an analyst in TheHive. This repository documents the architecture and a test plan. It does not contain a deployable Shuffle export.
 
 ## Run the Python triage queue
