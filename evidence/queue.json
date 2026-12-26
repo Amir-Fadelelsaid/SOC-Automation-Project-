@@ -1,0 +1,44 @@
+[
+  {
+    "deliveries": 2,
+    "event": {
+      "event_id": "demo-001",
+      "host": "LAB-WIN01",
+      "reputation": "timeout",
+      "rule_id": "demo-rule",
+      "source": "wazuh-lab",
+      "source_ip": "192.0.2.10",
+      "timestamp": "2025-01-01T12:00:00+00:00"
+    },
+    "priority": "review",
+    "status": "open"
+  },
+  {
+    "deliveries": 1,
+    "event": {
+      "event_id": "demo-002",
+      "host": "LAB-WIN01",
+      "reputation": "malicious",
+      "rule_id": "demo-rule",
+      "source": "wazuh-lab",
+      "source_ip": "192.0.2.10",
+      "timestamp": "2025-01-01T12:00:00+00:00"
+    },
+    "priority": "urgent",
+    "status": "open"
+  },
+  {
+    "deliveries": 1,
+    "event": {
+      "event_id": "demo-003",
+      "host": "LAB-WIN01",
+      "reputation": "benign",
+      "rule_id": "demo-rule",
+      "source": "wazuh-lab",
+      "source_ip": "192.0.2.10",
+      "timestamp": "2025-01-01T12:00:00+00:00"
+    },
+    "priority": "routine",
+    "status": "open"
+  }
+]
